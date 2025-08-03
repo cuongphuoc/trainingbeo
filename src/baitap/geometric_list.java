@@ -8,5 +8,7 @@ public class geometric_list {
 void add() {
 	htron a=new htron();
 	list.add(a);
+	list.add(a);
+	list.add(a);
 }
 }
